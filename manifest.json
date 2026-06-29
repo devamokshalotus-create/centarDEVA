@@ -1,0 +1,46 @@
+{
+  "name": "Somatic Sanctuary",
+  "short_name": "Sanctuary",
+  "description": "A refined, purpose-built coworking environment tailored exclusively for body psychotherapy practitioners and somatic therapists, featuring intentional design for movement and presence.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "https://media.base44.com/images/public/6a3fd05bb068024f94bd47b5/526e740cb_logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://media.base44.com/images/public/6a3fd05bb068024f94bd47b5/526e740cb_logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://media.base44.com/images/public/6a3fd05bb068024f94bd47b5/526e740cb_logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "https://media.base44.com/images/public/6a3fd05bb068024f94bd47b5/526e740cb_logo.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "https://media.base44.com/images/public/6a3fd05bb068024f94bd47b5/526e740cb_logo.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ]
+}
